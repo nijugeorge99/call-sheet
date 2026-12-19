@@ -172,7 +172,7 @@ ${L.length ? `<ul>${byTime(L).map(y => row(t, y)).join('')}</ul>` : `<p class="e
 }
 const editView = () => { const d = state.day; return `<h1>Plan the shoot</h1><p class="lead">Set the day, then add scenes and cast. The call sheet sorts itself by time.</p>
 <div class="pane"><section><div class="sh"><h2>Shoot day</h2></div><div class="f">
-<label class="w">Production<input data-day="prod" maxlength="80" placeholder="Title of the film or episode" autocomplete="off" value="${esc(d.prod || '')}"></label>
+<label class="w">Production<input data-day="prod" maxlength="80" placeholder="Film or Series title" autocomplete="off" value="${esc(d.prod || '')}"></label>
 <label>Date<input type="date" data-day="date" required value="${esc(d.date)}"></label>
 <label>General call<input type="time" data-day="call" required value="${esc(d.call)}"></label>
 <label class="w">Location<input data-day="loc" maxlength="120" required placeholder="Address or place name" autocomplete="off" value="${esc(d.loc)}"></label></div></section>
