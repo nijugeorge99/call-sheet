@@ -30,7 +30,7 @@ label{display:block;font-size:13px;font-weight:500;color:var(--m)}
 input{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:#0b0b0d99;box-shadow:inset 0 2px 6px #0006;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
 input::placeholder{color:var(--m);opacity:.7}input:hover{border-color:#ffffff33}
 input:focus{outline:0;border-color:var(--am);box-shadow:inset 0 2px 6px #0006,0 0 0 3px #f4b66a2e}
-.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}.f .w{grid-column:1/-1}.f>.btn{align-self:end}
+.f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}.f>*{min-width:0}.f .w{grid-column:1/-1}.f>.btn{align-self:end}
 .btn{height:48px;padding:0 22px;border-radius:99px;background:var(--g);color:#1a0d05;font-weight:650;box-shadow:inset 0 1px 0 #ffffff59,0 8px 24px #e47b3c40;transition:transform .15s,filter .2s}
 .btn:hover{filter:brightness(1.07)}.btn:active{transform:scale(.97)}
 .btn.sec{background:var(--glass);color:var(--w);border:1px solid var(--line);box-shadow:inset 0 1px 0 #ffffff14}
@@ -82,12 +82,12 @@ body.in #hero{transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1),visi
 .hc{position:relative;width:100%;max-width:1100px;margin:0 auto;padding:0 clamp(20px,6vw,56px) calc(44px + env(safe-area-inset-bottom,0px))}
 .hc>*{animation:up .9s cubic-bezier(.2,.8,.2,1) both}.hc>:nth-child(2){animation-delay:.08s}.hc>:nth-child(3){animation-delay:.16s}.hc>:nth-child(4){animation-delay:.24s}.hc>:nth-child(5){animation-delay:.32s}
 @keyframes up{from{opacity:0;transform:translateY(14px)}}
-.mk{display:inline-flex;align-items:center;gap:10px;height:36px;padding:0 16px;margin-bottom:26px;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:#ffffff14;border:1px solid #ffffff24;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.mk{display:inline-flex;align-items:center;gap:10px;height:36px;padding:0 16px;margin-bottom:18px;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:#ffffff14;border:1px solid #ffffff24;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
 .mk i{width:7px;height:7px;border-radius:50%;background:var(--am);box-shadow:0 0 10px 2px #f4b66a99}
-#hero h1{font-size:clamp(46px,12.5vw,104px);line-height:.96;letter-spacing:-.035em;margin-bottom:22px}
+#hero h1{font-size:clamp(42px,11.5vw,96px);line-height:.96;letter-spacing:-.035em;margin-bottom:16px}
 #hero h1 em{font-style:italic;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
-#hero p{max-width:34ch;color:#f5f0e9cc;font-size:clamp(16px,2.4vw,19px);margin-bottom:30px}
-.hb{display:flex;flex-wrap:wrap;gap:12px}#hero small{display:block;margin-top:22px;color:var(--m);font-size:13px}
+#hero p{max-width:34ch;color:#f5f0e9cc;font-size:clamp(16px,2.4vw,19px);margin-bottom:22px}
+.hb{display:flex;flex-wrap:wrap;gap:12px}.hb{gap:10px}.hb .btn.lg{height:52px;padding:0 18px;font-size:15px;white-space:nowrap}#hero small{display:block;margin-top:22px;color:var(--m);font-size:13px}
 dialog{margin:auto;width:calc(100% - 32px);max-width:380px;padding:24px;border:1px solid #ffffff24;border-radius:24px;background:#151519f2;color:var(--w);box-shadow:0 30px 80px #000}
 dialog::backdrop{background:#000000b3;backdrop-filter:blur(6px)}dialog h2{font:500 22px var(--serif);margin-bottom:6px}dialog .sub{margin-bottom:16px}dialog .f{margin-top:16px}
 @media(min-width:600px){.pane{padding:30px 32px}.doc{padding:40px 44px}.cast .r{grid-template-columns:60px 1fr 1fr}.cast .r .ch{grid-column:auto;font-size:16px}}
@@ -103,9 +103,8 @@ dialog::backdrop{background:#000000b3;backdrop-filter:blur(6px)}dialog h2{font:5
 <section id="hero" aria-label="Welcome"><div class="hl"></div><div class="hc">
 <span class="mk"><i></i>Callsheet</span>
 <h1>Every scene.<br>Every call.<br><em>One clear plan.</em></h1>
-<p>Everything your production team needs, in one beautifully organised call sheet.</p>
-<div class="hb"><button class="btn lg" data-a="enter">Create a Call Sheet</button><button class="btn lg sec" data-a="demo">See a sample</button></div>
-<small>No sign-in. Your sheet stays on this device.</small></div></section>
+<p>Your whole production, in one beautifully organised call sheet.</p>
+<div class="hb"><button class="btn lg" data-a="enter">Create a Call Sheet</button><button class="btn lg sec" data-a="demo">See a sample</button></div></div></section>
 <div id="isl" role="status" aria-live="polite"><div class="ih"><button class="ib" id="ib" aria-expanded="false"><i></i><span id="it"></span></button><button class="iu" id="iu" hidden>Undo</button></div><div class="im"><div><div class="ii" id="ii"></div></div></div></div>
 <main id="app"></main>
 <nav id="nav" aria-label="Main"></nav>
