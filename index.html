@@ -70,13 +70,14 @@ ul{list-style:none;padding:0}
 .im{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}#isl.open .im{grid-template-rows:1fr}.im>div{overflow:hidden}
 .ii{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;padding:4px 18px 18px;font-size:14px}.ii span{display:block;font-size:12px;color:var(--m)}
 #nav{bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:5px;border-radius:99px;transition:opacity .6s .3s,transform .6s .3s}
-#nav button{height:46px;padding:0 20px;border-radius:99px;color:var(--m);font-weight:600;font-size:15px;white-space:nowrap;transition:color .2s,background .3s,box-shadow .3s,transform .15s}
+#nav button{height:46px;padding:0 16px;border-radius:99px;color:var(--m);font-weight:600;font-size:14px;white-space:nowrap;transition:color .2s,background .3s,box-shadow .3s,transform .15s}
 #nav button:active{transform:scale(.96)}
 #nav .on{color:var(--w);background:linear-gradient(135deg,#f4b66a38,#c46a4330);box-shadow:inset 0 0 0 1px #f4b66a59,0 0 20px #e47b3c40}
 body:not(.in) :is(#isl,#nav,main){opacity:0;visibility:hidden;pointer-events:none;transform:translateY(14px)}
 body.in main{animation:rise .7s .15s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}}
-#hero{position:fixed;inset:0;margin:0;z-index:60;display:flex;align-items:flex-end;overflow:hidden;background:var(--k);transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1),visibility 0s .8s}
-body.in #hero{opacity:0;transform:scale(1.04) translateY(-3%);visibility:hidden;pointer-events:none}
+#hero{position:fixed;inset:0;margin:0;z-index:60;display:flex;align-items:flex-end;overflow:hidden;background:var(--k);transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1),visibility 0s}
+body:not(.in){overflow:hidden}
+body.in #hero{transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1),visibility 0s .8s;opacity:0;transform:scale(1.04) translateY(-3%);visibility:hidden;pointer-events:none}
 .hl{position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0d4d 0%,#0b0b0d00 30%,#0b0b0dd9 76%,#0b0b0d 100%),radial-gradient(circle at 86% 20%,#0000 0 24%,#f4b66a59 30%,#e47b3c33 40%,#0000 56%),radial-gradient(70% 50% at 88% 16%,#f4b66acc,#e47b3c66 35%,transparent 66%),radial-gradient(60% 45% at 8% 92%,#c46a4373,transparent 66%),var(--photo,linear-gradient(#0000,#0000)),radial-gradient(120% 80% at 75% 0%,#5a2a14,#0b0b0d 72%);background-size:cover;background-position:center}
 .hc{position:relative;width:100%;max-width:1100px;margin:0 auto;padding:0 clamp(20px,6vw,56px) calc(44px + env(safe-area-inset-bottom,0px))}
 .hc>*{animation:up .9s cubic-bezier(.2,.8,.2,1) both}.hc>:nth-child(2){animation-delay:.08s}.hc>:nth-child(3){animation-delay:.16s}.hc>:nth-child(4){animation-delay:.24s}.hc>:nth-child(5){animation-delay:.32s}
@@ -92,6 +93,7 @@ dialog::backdrop{background:#000000b3;backdrop-filter:blur(6px)}dialog h2{font:5
 @media(min-width:600px){.pane{padding:30px 32px}.doc{padding:40px 44px}.cast .r{grid-template-columns:60px 1fr 1fr}.cast .r .ch{grid-column:auto;font-size:16px}}
 @media(min-width:720px){.f.s{grid-template-columns:90px 130px 1fr auto}.f.c{grid-template-columns:1fr 1fr 130px auto}.f .w{grid-column:auto}}
 .skip *,.skip{transition:none!important;animation:none!important}
+@media(max-width:360px){#nav button{padding:0 11px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
 @media print{:root{--w:#000;--m:#444;--line:#ccc;--am:#000}html,body{background:#fff}body{padding:0}body::before,body::after,#hero,#isl,#nav,.noprint{display:none}main{max-width:none;opacity:1!important;visibility:visible!important}.doc{border:0;background:none;box-shadow:none;padding:0;backdrop-filter:none}.doc::before{display:none}.meta .gc b{background:none;color:#000}.r.next::before{display:none}}
 </style>
@@ -191,7 +193,7 @@ function render() {
   document.body.dataset.v = view;
   $('#app').innerHTML = view === 'edit' && !shared ? editView() : sheet();
   $('#nav').innerHTML = shared ? '<button data-a="print">Print</button><button class="on" data-a="mine">Make your own</button>'
-    : [['edit', 'Plan'], ['sheet', 'Call sheet']].map(([k, l]) => `<button data-a="view" data-id="${k}" class="${view === k ? 'on' : ''}" aria-pressed="${view === k}">${l}</button>`).join('') + '<button data-a="share">Share</button>';
+    : '<button data-a="home" aria-label="Back to home screen">Home</button>' + [['edit', 'Plan'], ['sheet', 'Call sheet']].map(([k, l]) => `<button data-a="view" data-id="${k}" class="${view === k ? 'on' : ''}" aria-pressed="${view === k}">${l}</button>`).join('') + '<button data-a="share">Share</button>';
   updateIsland();
 }
 const ask = (title, hint) => new Promise(res => {
@@ -232,6 +234,7 @@ document.addEventListener('click', e => {
   const a = b.dataset.a, t = b.dataset.t, id = b.dataset.id;
   if (shared && !['print', 'mine', 'unlock'].includes(a)) return;
   if (a === 'view') { view = id; editing = null; render(); scrollTo(0, 0); }
+  else if (a === 'home') { $('#isl').classList.remove('open'); document.body.classList.remove('in'); try { sessionStorage.removeItem('cs.in'); } catch (e) {} scrollTo(0, 0); }
   else if (a === 'enter') { view = 'edit'; render(); enter(); }
   else if (a === 'demo') { if (!state.scenes.length && !state.cast.length && !state.day.loc) { state = CS.clean(sample()); save(); } view = 'sheet'; render(); enter(); }
   else if (a === 'share') share();
