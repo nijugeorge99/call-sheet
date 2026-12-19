@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0B0B0D">
+<meta name="robots" content="noindex,nofollow">
+<title>Callsheet</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27><rect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%23E47B3C%27/><path d=%27M8 11h16M8 16h16M8 21h9%27 stroke=%27%230B0B0D%27 stroke-width=%272.5%27/></svg>">
+<style>
+:root{--k:#0B0B0D;--c:#151519;--or:#E47B3C;--am:#F4B66A;--w:#F5F0E9;--m:#a39b90;--line:#ffffff1a;--glass:#ffffff0d;--bad:#ff8f78;--g:linear-gradient(135deg,#F4B66A,#E47B3C 58%,#C46A43);
+--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Source Serif 4",Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{background:var(--k)}
+body{color:var(--w);font:400 16px/1.5 var(--sans);-webkit-font-smoothing:antialiased;min-height:100dvh;padding:calc(84px + env(safe-area-inset-top,0px)) 16px calc(120px + env(safe-area-inset-bottom,0px))}
+body::before{content:"";position:fixed;inset:-10%;z-index:-1;background:radial-gradient(55% 45% at 92% 0%,#e47b3c55,transparent 70%),radial-gradient(60% 50% at 0% 100%,#c46a4344,transparent 70%),radial-gradient(40% 30% at 50% 40%,#f4b66a0f,transparent 70%),linear-gradient(180deg,#151519,#0B0B0D);transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+body[data-v=sheet]::before{transform:translate(-5%,3%) scale(1.06)}
+body::after{content:"";position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--am);outline-offset:2px}
+main{max-width:720px;margin:auto}
+h1{font:500 clamp(30px,7vw,40px)/1.08 var(--serif);letter-spacing:-.02em}
+.lead{color:var(--m);margin:8px 0 22px;max-width:44ch}
+.pane,.doc{border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,#ffffff12,#ffffff06);box-shadow:inset 0 1px 0 #ffffff14,0 24px 60px #00000066;backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%)}
+.pane{padding:22px 18px}
+section{margin-top:36px}.pane section{margin:0;padding:26px 0;border-top:1px solid var(--line)}.pane section:first-child{border-top:0;padding-top:0}.pane section:last-child{padding-bottom:0}
+.sh{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:14px}
+.sh h2{font:500 22px var(--serif);letter-spacing:-.01em}.sh .c{font-size:13px;color:var(--m);font-variant-numeric:tabular-nums}
+label{display:block;font-size:13px;font-weight:500;color:var(--m)}
+input{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:1px solid var(--line);border-radius:14px;background:#0b0b0d99;box-shadow:inset 0 2px 6px #0006;-webkit-appearance:none;appearance:none;transition:border-color .2s,box-shadow .2s}
+input::placeholder{color:var(--m);opacity:.7}input:hover{border-color:#ffffff33}
+input:focus{outline:0;border-color:var(--am);box-shadow:inset 0 2px 6px #0006,0 0 0 3px #f4b66a2e}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:12px}.f .w{grid-column:1/-1}.f>.btn{align-self:end}
+.btn{height:48px;padding:0 22px;border-radius:99px;background:var(--g);color:#1a0d05;font-weight:650;box-shadow:inset 0 1px 0 #ffffff59,0 8px 24px #e47b3c40;transition:transform .15s,filter .2s}
+.btn:hover{filter:brightness(1.07)}.btn:active{transform:scale(.97)}
+.btn.sec{background:var(--glass);color:var(--w);border:1px solid var(--line);box-shadow:inset 0 1px 0 #ffffff14}
+.btn.lg{height:56px;padding:0 28px;font-size:17px}
+.tx{min-height:44px;padding:0 8px;color:var(--m);font-size:14px;font-weight:500;transition:color .2s}.tx:hover{color:var(--w)}.tx.del:hover{color:var(--bad)}
+ul{list-style:none;padding:0}
+.er{display:grid;grid-template-columns:56px 1fr auto;gap:0 12px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.er b{font-variant-numeric:tabular-nums}.sub{display:block;color:var(--m);font-size:14px;overflow-wrap:anywhere}.ac{display:flex}
+.empty{padding:20px;border:1px dashed #ffffff2e;border-radius:14px;color:var(--m);font-size:15px}
+.ed{margin-bottom:12px;font-size:14px;font-weight:600;color:var(--am)}.ed .tx{min-height:0;padding:0;color:inherit;text-decoration:underline}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.doc{position:relative;overflow:hidden;padding:26px 20px}
+.doc::before{content:"";position:absolute;inset:0 0 auto 0;height:240px;background:radial-gradient(70% 100% at 100% 0%,#e47b3c38,transparent 70%);pointer-events:none}
+.doc>*{position:relative}
+.k{font-size:13px;color:var(--m)}
+.pt{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--am);margin-bottom:10px}
+.dt{font-size:clamp(28px,7vw,40px);margin-bottom:8px}.loc{color:#f5f0e9d9}
+.meta{display:grid;grid-template-columns:1.2fr 1fr 1fr;margin-top:24px;border-top:1px solid #ffffff38;border-bottom:1px solid var(--line)}
+.meta>div{padding:12px 12px 12px 0}.meta>div+div{padding-left:12px;border-left:1px solid var(--line)}
+.meta b{display:block;font:500 28px/1.15 var(--serif);font-variant-numeric:tabular-nums}
+.meta .gc b{font-size:38px;line-height:1;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.doc section{margin-top:32px}
+.r{display:grid;grid-template-columns:60px 52px 1fr;gap:0 12px;padding:12px 0;border-bottom:1px solid var(--line);position:relative;overflow-wrap:anywhere}
+.r time{font-weight:600;font-variant-numeric:tabular-nums;color:var(--am)}.r .sn{font-weight:600;color:var(--m)}
+.cast .r{grid-template-columns:60px 1fr}.cast .r .ch{grid-column:2;color:var(--m);font-size:14px}
+.r.next::before{content:"";position:absolute;left:-12px;top:12px;bottom:12px;width:3px;border-radius:2px;background:var(--g);box-shadow:0 0 10px #e47b3c99}
+#isl,#nav{position:fixed;z-index:50;left:50%;translate:-50% 0;background:#151519b8;border:1px solid #ffffff1f;backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 1px 0 #ffffff1f,0 14px 40px #000000a0}
+#isl{top:calc(10px + env(safe-area-inset-top,0px));width:min(272px,calc(100vw - 32px));border-radius:26px;overflow:hidden;transition:width .5s cubic-bezier(.2,.8,.2,1),opacity .6s .2s,transform .6s .2s}
+#isl.open,#isl.msg{width:min(388px,calc(100vw - 32px))}#isl.open{background:#151519eb}
+.ih{display:flex;align-items:center}
+.ib{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:44px;padding:0 18px;text-align:left;font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.ib i{flex:none;width:8px;height:8px;border-radius:50%;background:#6b655c;transition:background .3s,box-shadow .3s}
+#isl.ok .ib i{background:var(--am);box-shadow:0 0 10px 2px #f4b66a99}#isl.bad .ib i{background:var(--bad);box-shadow:0 0 10px 2px #ff8f7899}
+#it{display:flex;align-items:center;gap:10px;min-width:0}#it u{width:1px;height:14px;background:#ffffff40}
+#isl.msg .ib{text-transform:none;letter-spacing:0;font-size:14px;font-weight:500}
+.iu{height:44px;padding:0 18px;color:var(--am);font-weight:600;font-size:14px}
+.im{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1)}#isl.open .im{grid-template-rows:1fr}.im>div{overflow:hidden}
+.ii{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;padding:4px 18px 18px;font-size:14px}.ii span{display:block;font-size:12px;color:var(--m)}
+#nav{bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;padding:5px;border-radius:99px;transition:opacity .6s .3s,transform .6s .3s}
+#nav button{height:46px;padding:0 20px;border-radius:99px;color:var(--m);font-weight:600;font-size:15px;white-space:nowrap;transition:color .2s,background .3s,box-shadow .3s,transform .15s}
+#nav button:active{transform:scale(.96)}
+#nav .on{color:var(--w);background:linear-gradient(135deg,#f4b66a38,#c46a4330);box-shadow:inset 0 0 0 1px #f4b66a59,0 0 20px #e47b3c40}
+body:not(.in) :is(#isl,#nav,main){opacity:0;visibility:hidden;pointer-events:none;transform:translateY(14px)}
+body.in main{animation:rise .7s .15s cubic-bezier(.2,.8,.2,1) both}@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+#hero{position:fixed;inset:0;margin:0;z-index:60;display:flex;align-items:flex-end;overflow:hidden;background:var(--k);transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1),visibility 0s .8s}
+body.in #hero{opacity:0;transform:scale(1.04) translateY(-3%);visibility:hidden;pointer-events:none}
+.hl{position:absolute;inset:0;background:linear-gradient(180deg,#0b0b0d4d 0%,#0b0b0d00 30%,#0b0b0dd9 76%,#0b0b0d 100%),radial-gradient(circle at 86% 20%,#0000 0 24%,#f4b66a59 30%,#e47b3c33 40%,#0000 56%),radial-gradient(70% 50% at 88% 16%,#f4b66acc,#e47b3c66 35%,transparent 66%),radial-gradient(60% 45% at 8% 92%,#c46a4373,transparent 66%),var(--photo,linear-gradient(#0000,#0000)),radial-gradient(120% 80% at 75% 0%,#5a2a14,#0b0b0d 72%);background-size:cover;background-position:center}
+.hc{position:relative;width:100%;max-width:1100px;margin:0 auto;padding:0 clamp(20px,6vw,56px) calc(44px + env(safe-area-inset-bottom,0px))}
+.hc>*{animation:up .9s cubic-bezier(.2,.8,.2,1) both}.hc>:nth-child(2){animation-delay:.08s}.hc>:nth-child(3){animation-delay:.16s}.hc>:nth-child(4){animation-delay:.24s}.hc>:nth-child(5){animation-delay:.32s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.mk{display:inline-flex;align-items:center;gap:10px;height:36px;padding:0 16px;margin-bottom:26px;border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;background:#ffffff14;border:1px solid #ffffff24;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.mk i{width:7px;height:7px;border-radius:50%;background:var(--am);box-shadow:0 0 10px 2px #f4b66a99}
+#hero h1{font-size:clamp(46px,12.5vw,104px);line-height:.96;letter-spacing:-.035em;margin-bottom:22px}
+#hero h1 em{font-style:italic;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+#hero p{max-width:34ch;color:#f5f0e9cc;font-size:clamp(16px,2.4vw,19px);margin-bottom:30px}
+.hb{display:flex;flex-wrap:wrap;gap:12px}#hero small{display:block;margin-top:22px;color:var(--m);font-size:13px}
+dialog{margin:auto;width:calc(100% - 32px);max-width:380px;padding:24px;border:1px solid #ffffff24;border-radius:24px;background:#151519f2;color:var(--w);box-shadow:0 30px 80px #000}
+dialog::backdrop{background:#000000b3;backdrop-filter:blur(6px)}dialog h2{font:500 22px var(--serif);margin-bottom:6px}dialog .sub{margin-bottom:16px}dialog .f{margin-top:16px}
+@media(min-width:600px){.pane{padding:30px 32px}.doc{padding:40px 44px}.cast .r{grid-template-columns:60px 1fr 1fr}.cast .r .ch{grid-column:auto;font-size:16px}}
+@media(min-width:720px){.f.s{grid-template-columns:90px 130px 1fr auto}.f.c{grid-template-columns:1fr 1fr 130px auto}.f .w{grid-column:auto}}
+.skip *,.skip{transition:none!important;animation:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}}
+@media print{:root{--w:#000;--m:#444;--line:#ccc;--am:#000}html,body{background:#fff}body{padding:0}body::before,body::after,#hero,#isl,#nav,.noprint{display:none}main{max-width:none;opacity:1!important;visibility:visible!important}.doc{border:0;background:none;box-shadow:none;padding:0;backdrop-filter:none}.doc::before{display:none}.meta .gc b{background:none;color:#000}.r.next::before{display:none}}
+</style>
+</head>
+<body>
+<script>try{if(sessionStorage.getItem('cs.in')||/^#[se]=/.test(location.hash))document.body.className='in skip'}catch(e){}</script>
+<section id="hero" aria-label="Welcome"><div class="hl"></div><div class="hc">
+<span class="mk"><i></i>Callsheet</span>
+<h1>Every scene.<br>Every call.<br><em>One clear plan.</em></h1>
+<p>Everything your production team needs, in one beautifully organised call sheet.</p>
+<div class="hb"><button class="btn lg" data-a="enter">Create a Call Sheet</button><button class="btn lg sec" data-a="demo">See a sample</button></div>
+<small>No sign-in. Your sheet stays on this device.</small></div></section>
+<div id="isl" role="status" aria-live="polite"><div class="ih"><button class="ib" id="ib" aria-expanded="false"><i></i><span id="it"></span></button><button class="iu" id="iu" hidden>Undo</button></div><div class="im"><div><div class="ii" id="ii"></div></div></div></div>
+<main id="app"></main>
+<nav id="nav" aria-label="Main"></nav>
+<dialog id="dlg"><form id="pf"><h2 id="pt"></h2><p class="sub" id="ph"></p><label>Passphrase<input id="pw" type="password" autocomplete="off"></label><div class="f"><button class="btn">Continue</button><button type="button" class="btn sec" id="pc">Cancel</button></div></form></dialog>
+<script src="lib.js"></script>
+<script>
+const CS = window.CallSheet, KEY = 'callsheet.v1', $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const uid = () => Math.random().toString(36).slice(2, 9);
+const empty = () => ({ day: { date: '', loc: '', call: '' }, scenes: [], cast: [] });
+let msgOn = false, state = empty(), shared = false, view = 'edit', editing = null, timer, locked = null;
+
+function sample() {
+  const t = new Date(Date.now() + 864e5), p = n => String(n).padStart(2, '0');
+  return { day: { prod: 'The Last Ferry', date: `${t.getFullYear()}-${p(t.getMonth() + 1)}-${p(t.getDate())}`, loc: 'Fort Kochi Beach, Kochi', call: '06:30' },
+    scenes: [{ num: '1', desc: 'Sunrise establishing shot on the beach', time: '06:45' }, { num: '2', desc: 'Lead argues with the director on the pier', time: '08:30' },
+             { num: '4A', desc: 'Chase through the fish market', time: '11:00' }, { num: '10', desc: 'Golden-hour farewell', time: '17:15' }],
+    cast: [{ name: 'Aisha Menon', role: 'Meera', time: '06:00' }, { name: 'Rohan Das', role: 'Arjun', time: '07:30' }, { name: 'Priya Nair', role: 'Mother', time: '10:00' }] };
+}
+function updateIsland() {
+  if (msgOn) return;
+  const d = state.day, st = CS.status(d), dt = d.date ? D(d.date).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) : 'Set date';
+  $('#isl').classList.toggle('ok', !!(d.date && d.loc && d.call));
+  $('#it').innerHTML = `<span>${dt}</span><u></u><span>Call ${esc(d.call || '--:--')}</span>`;
+  $('#ii').innerHTML = `<div><span>Location</span>${esc(d.loc || 'Not set')}</div><div><span>Status</span>${esc(st ? st.text : 'Set date and call time')}</div><div><span>Scenes</span>${state.scenes.length}</div><div><span>Cast</span>${state.cast.length}</div>`;
+}
+function endMsg() { msgOn = false; $('#isl').classList.remove('msg', 'bad'); $('#iu').hidden = true; updateIsland(); }
+function toast(msg, undo, bad) {
+  const e = $('#isl'), u = $('#iu'); msgOn = true; e.classList.remove('open'); e.classList.add('msg'); e.classList.toggle('bad', !!bad);
+  $('#it').textContent = msg; u.hidden = !undo; u.onclick = () => { undo(); endMsg(); };
+  clearTimeout(timer); timer = setTimeout(endMsg, undo ? 5000 : 2600);
+}
+function enter() { document.body.classList.add('in'); try { sessionStorage.setItem('cs.in', '1'); } catch (e) {} scrollTo(0, 0); }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { toast('Can’t save in this browser. Your changes will be lost on refresh.', 0, 1); } };
+function load() {
+  locked = null;
+  if (location.hash.startsWith('#e=')) { shared = true; state = empty(); view = 'sheet'; locked = location.hash.slice(3); return; }
+  if (location.hash.startsWith('#s=')) {
+    const d = CS.decode(location.hash.slice(3));
+    if (d) { shared = true; state = d; view = 'sheet'; return; }
+    toast('This link is broken. Ask for a new one.', 0, 1);
+  }
+  shared = false;
+  try { state = CS.clean(JSON.parse(localStorage.getItem(KEY))) || empty(); } catch (e) { state = empty(); }
+  view = state.scenes.length || state.cast.length ? 'sheet' : 'edit';
+}
+const D = s => { const [y, m, n] = s.split('-').map(Number); return new Date(y, m - 1, n); };
+const byTime = L => [...L].sort((a, b) => CS.toMin(a.time) - CS.toMin(b.time) || (a.num || a.name).localeCompare(b.num || b.name, undefined, { numeric: true }));
+
+const row = (t, x) => { const sc = t === 'scene', lab = esc(sc ? 'scene ' + x.num : x.name);
+  return `<li class="er"><b>${x.time}</b><div>${sc ? 'Scene ' + esc(x.num) : esc(x.name)}<span class="sub">${esc(sc ? x.desc : x.role)}</span></div><span class="ac"><button class="tx" data-a="edit" data-t="${t}" data-id="${x.id}" aria-label="Edit ${lab}">Edit</button><button class="tx del" data-a="del" data-t="${t}" data-id="${x.id}" aria-label="Delete ${lab}">Delete</button></span></li>`; };
+
+function block(t) {
+  const sc = t === 'scene', L = sc ? state.scenes : state.cast, ed = editing && editing.t === t, x = ed ? L.find(y => y.id === editing.id) : null, v = k => (x ? esc(x[k]) : '');
+  return `<section><div class="sh"><h2>${sc ? 'Scenes' : 'Cast'}</h2><span class="c">${L.length}</span></div>
+${x ? `<p class="ed">Editing ${sc ? 'scene ' + esc(x.num) : esc(x.name)} <button type="button" class="tx" data-a="cancel">Cancel</button></p>` : ''}
+<form data-f="${t}" class="f ${sc ? 's' : 'c'}" style="margin-bottom:12px">${sc
+  ? `<label>Scene<input name="num" maxlength="8" placeholder="4A" autocomplete="off" required value="${v('num')}"></label><label>Time<input name="time" type="time" required value="${v('time')}"></label><label class="w">Description<input name="desc" maxlength="200" placeholder="What happens in this scene" autocomplete="off" required value="${v('desc')}"></label>`
+  : `<label class="w">Actor<input name="name" maxlength="60" autocomplete="off" required value="${v('name')}"></label><label>Character<input name="role" maxlength="60" autocomplete="off" required value="${v('role')}"></label><label>Call time<input name="time" type="time" required value="${v('time')}"></label>`}
+<button class="btn w">${x ? 'Save changes' : sc ? 'Add scene' : 'Add cast member'}</button></form>
+${L.length ? `<ul>${byTime(L).map(y => row(t, y)).join('')}</ul>` : `<p class="empty">${sc ? 'No scenes yet. Add the first one above and it will sit in time order.' : 'No cast yet. Add an actor, their character and a call time.'}</p>`}</section>`;
+}
+const editView = () => { const d = state.day; return `<h1>Plan the shoot</h1><p class="lead">Set the day, then add scenes and cast. The call sheet sorts itself by time.</p>
+<div class="pane"><section><div class="sh"><h2>Shoot day</h2></div><div class="f">
+<label class="w">Production<input data-day="prod" maxlength="80" placeholder="Title of the film or episode" autocomplete="off" value="${esc(d.prod || '')}"></label>
+<label>Date<input type="date" data-day="date" required value="${esc(d.date)}"></label>
+<label>General call<input type="time" data-day="call" required value="${esc(d.call)}"></label>
+<label class="w">Location<input data-day="loc" maxlength="120" required placeholder="Address or place name" autocomplete="off" value="${esc(d.loc)}"></label></div></section>
+${block('scene')}${block('cast')}</div>
+<div class="act"><button class="btn" data-a="view" data-id="sheet">Preview call sheet</button><button class="btn sec" data-a="sample">Load sample</button><button class="btn sec" data-a="clear">Clear all</button></div>`; };
+
+function sheet() {
+  if (locked) return `<div class="doc"><h1>This sheet is locked</h1><p class="lead">Ask the sender for the passphrase.</p><div class="act"><button class="btn" data-a="unlock">Enter passphrase</button></div></div>`;
+  const d = state.day, sc = byTime(state.scenes), ca = byTime(state.cast);
+  if (!d.date && !d.loc && !d.call && !sc.length && !ca.length) return `<div class="doc"><h1>Your call sheet will appear here</h1><p class="lead">Add the shoot day, scenes and cast, or open a sample to see how it looks.</p><div class="act"><button class="btn" data-a="view" data-id="edit">Start planning</button><button class="btn sec" data-a="sample">Load sample</button></div></div>`;
+  const st = CS.status(d), nx = st && st.days === 0 ? CS.nextIdx(sc) : -1, dt = d.date ? D(d.date) : null;
+  return `<article class="doc"><div class="pt">${esc(d.prod || 'Call sheet')}</div><h1 class="dt">${dt ? dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : 'Date not set'}</h1>
+<div class="loc">${esc(d.loc || 'Location not set')}</div>
+<div class="meta"><div class="gc"><span class="k">General call</span><b>${esc(d.call || '--:--')}</b></div><div><span class="k">Scenes</span><b>${sc.length}</b></div><div><span class="k">Cast</span><b>${ca.length}</b></div></div>
+<section><div class="sh"><h2>Schedule</h2></div>${sc.length ? sc.map((x, i) => `<div class="r${i === nx ? ' next' : ''}"><time>${x.time}</time><span class="sn">${esc(x.num)}</span><span>${esc(x.desc)}</span></div>`).join('') : '<p class="empty">No scenes scheduled.</p>'}</section>
+<section class="cast"><div class="sh"><h2>Cast</h2></div>${ca.length ? ca.map(x => `<div class="r"><time>${x.time}</time><span>${esc(x.name)}</span><span class="ch">${esc(x.role)}</span></div>`).join('') : '<p class="empty">No cast added.</p>'}</section></article>
+<div class="act noprint">${shared ? '' : '<button class="btn" data-a="view" data-id="edit">Back to editing</button>'}<button class="btn sec" data-a="print">Print or save as PDF</button></div>`;
+}
+function render() {
+  document.body.dataset.v = view;
+  $('#app').innerHTML = view === 'edit' && !shared ? editView() : sheet();
+  $('#nav').innerHTML = shared ? '<button data-a="print">Print</button><button class="on" data-a="mine">Make your own</button>'
+    : [['edit', 'Plan'], ['sheet', 'Call sheet']].map(([k, l]) => `<button data-a="view" data-id="${k}" class="${view === k ? 'on' : ''}" aria-pressed="${view === k}">${l}</button>`).join('') + '<button data-a="share">Share</button>';
+  updateIsland();
+}
+const ask = (title, hint) => new Promise(res => {
+  const d = $('#dlg'); $('#pt').textContent = title; $('#ph').textContent = hint; $('#pw').value = '';
+  const done = v => { d.close(); res(v); };
+  $('#pf').onsubmit = e => { e.preventDefault(); done($('#pw').value); };
+  $('#pc').onclick = () => done(null); d.oncancel = () => res(null); d.showModal();
+});
+async function unlockFlow() {
+  let hint = 'Enter the passphrase you were given.';
+  while (locked) {
+    const pw = await ask('This sheet is locked', hint);
+    if (pw === null) return;
+    const d = await CS.unlock(locked, pw);
+    if (d) { state = d; locked = null; render(); toast('Unlocked. This copy is read-only.'); } else hint = 'Wrong passphrase. Try again.';
+  }
+}
+async function share() {
+  const d = state.day, miss = ['date', 'loc', 'call'].find(k => !d[k]);
+  if (miss || !(state.scenes.length || state.cast.length)) {
+    view = 'edit'; render();
+    const el = document.querySelector(miss ? `[data-day=${miss}]` : '[data-f=scene] input'); el.focus(); el.reportValidity();
+    return toast(miss ? 'Add the shoot day before sharing' : 'Add a scene or cast member before sharing', 0, 1);
+  }
+  const pw = await ask('Lock this link?', 'Optional. Anyone opening it will need this passphrase. Leave empty for an open link.');
+  if (pw === null) return;
+  if (pw && !CS.canLock) return toast('Locking needs a secure (https) page', 0, 1);
+  const url = location.href.split('#')[0] + (pw ? '#e=' + await CS.lock(state, pw) : '#s=' + CS.encode(state));
+  try {
+    if (navigator.share) { await navigator.share({ title: 'Call sheet: ' + d.loc, url }); return; }
+    await navigator.clipboard.writeText(url); toast(pw ? 'Locked link copied' : 'Link copied. Anyone with it can open the sheet.');
+  } catch (e) { if (e.name !== 'AbortError') prompt('Copy this link', url); }
+}
+document.addEventListener('click', e => {
+  if (e.target.closest('#ib')) { if (!msgOn) $('#ib').setAttribute('aria-expanded', $('#isl').classList.toggle('open')); return; }
+  if (!e.target.closest('#isl')) $('#isl').classList.remove('open');
+  const b = e.target.closest('[data-a]'); if (!b) return;
+  const a = b.dataset.a, t = b.dataset.t, id = b.dataset.id;
+  if (shared && !['print', 'mine', 'unlock'].includes(a)) return;
+  if (a === 'view') { view = id; editing = null; render(); scrollTo(0, 0); }
+  else if (a === 'enter') { view = 'edit'; render(); enter(); }
+  else if (a === 'demo') { if (!state.scenes.length && !state.cast.length && !state.day.loc) { state = CS.clean(sample()); save(); } view = 'sheet'; render(); enter(); }
+  else if (a === 'share') share();
+  else if (a === 'print') print();
+  else if (a === 'unlock') unlockFlow();
+  else if (a === 'mine') { history.replaceState(null, '', location.href.split('#')[0]); load(); render(); scrollTo(0, 0); }
+  else if (a === 'cancel') { editing = null; render(); }
+  else if (a === 'del') {
+    const L = t === 'scene' ? state.scenes : state.cast, i = L.findIndex(x => x.id === id), x = L[i];
+    L.splice(i, 1); save(); render();
+    toast((t === 'scene' ? 'Scene ' + x.num : x.name) + ' deleted', () => { L.splice(i, 0, x); save(); render(); });
+  }
+  else if (a === 'edit') {
+    editing = { t, id }; render();
+    const f = document.querySelector(`[data-f="${t}"]`); f.scrollIntoView({ block: 'center' }); f.querySelector('input').focus({ preventScroll: true });
+  }
+  else if (a === 'sample') { state = CS.clean(sample()); save(); view = 'sheet'; render(); toast('Sample loaded. Edit anything or clear it.'); }
+  else if (a === 'clear' && confirm('Delete the whole call sheet? This cannot be undone.')) { state = empty(); save(); render(); }
+});
+document.addEventListener('input', e => {
+  if (e.target.setCustomValidity) e.target.setCustomValidity('');
+  const k = e.target.dataset.day; if (!k || shared) return;
+  state.day[k] = e.target.value; save();
+});
+document.addEventListener('submit', e => {
+  const f = e.target, t = f.dataset.f; if (!t) return;
+  e.preventDefault();
+  const v = Object.fromEntries([...new FormData(f)].map(([k, x]) => [k, x.trim()]));
+  const blank = Object.keys(v).find(k => !v[k]);
+  if (blank) { f.elements[blank].setCustomValidity('Please fill this in'); return f.elements[blank].reportValidity(); }
+  const L = t === 'scene' ? state.scenes : state.cast, id = editing && editing.t === t ? editing.id : null;
+  if (t === 'scene' && L.some(s => s.num.toLowerCase() === v.num.toLowerCase() && s.id !== id)) {
+    f.elements.num.setCustomValidity(`Scene ${v.num} is already in the schedule`); return f.elements.num.reportValidity();
+  }
+  const x = { id: id || uid(), ...v }, i = L.findIndex(y => y.id === id);
+  i >= 0 ? (L[i] = x) : L.push(x);
+  editing = null; save(); render();
+  toast(id ? 'Changes saved' : t === 'scene' ? `Scene ${x.num} added` : `${x.name} added`);
+  document.querySelector(`[data-f="${t}"] input`).focus({ preventScroll: true });
+});
+addEventListener('hashchange', () => { load(); render(); unlockFlow(); });
+setInterval(() => { if (view === 'sheet' && !locked && !$('dialog[open]')) render(); }, 6e4);
+load(); render();
+try { if (shared || sessionStorage.getItem('cs.in')) document.body.classList.add('in'); } catch (e) {}
+const im = new Image(); im.onload = () => $('#hero .hl').style.setProperty('--photo', 'url(hero.jpg)'); im.src = 'hero.jpg';
+setInterval(updateIsland, 3e4);
+requestAnimationFrame(() => requestAnimationFrame(() => document.body.classList.remove('skip')));
+ if (shared && !locked) toast('Shared call sheet. Read-only.'); unlockFlow();
+</script>
+</body>
+</html>
