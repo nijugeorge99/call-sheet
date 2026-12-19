@@ -37,7 +37,7 @@ input:focus{outline:0;border-color:var(--am);box-shadow:inset 0 2px 6px #0006,0 
 .btn.lg{height:56px;padding:0 28px;font-size:17px}
 .tx{min-height:44px;padding:0 8px;color:var(--m);font-size:14px;font-weight:500;transition:color .2s}.tx:hover{color:var(--w)}.tx.del:hover{color:var(--bad)}
 ul{list-style:none;padding:0}
-.er{display:grid;grid-template-columns:56px 1fr auto;gap:0 12px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
+.er{display:grid;grid-template-columns:80px 1fr auto;gap:0 12px;align-items:center;padding:4px 0;border-bottom:1px solid var(--line)}
 .er b{font-variant-numeric:tabular-nums}.sub{display:block;color:var(--m);font-size:14px;overflow-wrap:anywhere}.ac{display:flex}
 .empty{padding:20px;border:1px dashed #ffffff2e;border-radius:14px;color:var(--m);font-size:15px}
 .ed{margin-bottom:12px;font-size:14px;font-weight:600;color:var(--am)}.ed .tx{min-height:0;padding:0;color:inherit;text-decoration:underline}
@@ -52,16 +52,16 @@ ul{list-style:none;padding:0}
 .meta>div{padding:12px 12px 12px 0}.meta>div+div{padding-left:12px;border-left:1px solid var(--line)}
 .meta b{display:block;font:500 28px/1.15 var(--serif);font-variant-numeric:tabular-nums}
 .meta .gc b{font-size:38px;line-height:1;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
-.doc section{margin-top:32px}
-.r{display:grid;grid-template-columns:60px 52px 1fr;gap:0 12px;padding:12px 0;border-bottom:1px solid var(--line);position:relative;overflow-wrap:anywhere}
+.doc section{margin-top:32px}.ap{font:600 14px var(--sans);-webkit-text-fill-color:var(--m);color:var(--m)}@media(max-width:360px){.er{grid-template-columns:68px 1fr auto;gap:0 8px}.er b,.r time{font-size:14px}.r{grid-template-columns:76px 36px 1fr}.cast .r{grid-template-columns:76px 1fr}}
+.r{display:grid;grid-template-columns:84px 44px 1fr;gap:0 12px;padding:12px 0;border-bottom:1px solid var(--line);position:relative;overflow-wrap:anywhere}
 .r time{font-weight:600;font-variant-numeric:tabular-nums;color:var(--am)}.r .sn{font-weight:600;color:var(--m)}
-.cast .r{grid-template-columns:60px 1fr}.cast .r .ch{grid-column:2;color:var(--m);font-size:14px}
+.cast .r{grid-template-columns:84px 1fr}.cast .r .ch{grid-column:2;color:var(--m);font-size:14px}
 .r.next::before{content:"";position:absolute;left:-12px;top:12px;bottom:12px;width:3px;border-radius:2px;background:var(--g);box-shadow:0 0 10px #e47b3c99}
 #isl,#nav{position:fixed;z-index:50;left:50%;translate:-50% 0;background:#151519b8;border:1px solid #ffffff1f;backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 1px 0 #ffffff1f,0 14px 40px #000000a0}
-#isl{top:calc(10px + env(safe-area-inset-top,0px));width:min(272px,calc(100vw - 32px));border-radius:26px;overflow:hidden;transition:width .5s cubic-bezier(.2,.8,.2,1),opacity .6s .2s,transform .6s .2s}
+#isl{top:calc(10px + env(safe-area-inset-top,0px));width:min(300px,calc(100vw - 32px));border-radius:26px;overflow:hidden;transition:width .5s cubic-bezier(.2,.8,.2,1),opacity .6s .2s,transform .6s .2s}
 #isl.open,#isl.msg{width:min(388px,calc(100vw - 32px))}#isl.open{background:#151519eb}
 .ih{display:flex;align-items:center}
-.ib{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:44px;padding:0 18px;text-align:left;font-size:12px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap}
+.ib{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:44px;padding:0 18px;text-align:left;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
 .ib i{flex:none;width:8px;height:8px;border-radius:50%;background:#6b655c;transition:background .3s,box-shadow .3s}
 #isl.ok .ib i{background:var(--am);box-shadow:0 0 10px 2px #f4b66a99}#isl.bad .ib i{background:var(--bad);box-shadow:0 0 10px 2px #ff8f7899}
 #it{display:flex;align-items:center;gap:10px;min-width:0}#it u{width:1px;height:14px;background:#ffffff40}
@@ -90,7 +90,7 @@ body.in #hero{transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1),visi
 .hb{display:flex;flex-wrap:wrap;gap:12px}.hb{gap:10px}.hb .btn.lg{height:52px;padding:0 18px;font-size:15px;white-space:nowrap}#hero small{display:block;margin-top:22px;color:var(--m);font-size:13px}
 dialog{margin:auto;width:calc(100% - 32px);max-width:380px;padding:24px;border:1px solid #ffffff24;border-radius:24px;background:#151519f2;color:var(--w);box-shadow:0 30px 80px #000}
 dialog::backdrop{background:#000000b3;backdrop-filter:blur(6px)}dialog h2{font:500 22px var(--serif);margin-bottom:6px}dialog .sub{margin-bottom:16px}dialog .f{margin-top:16px}
-@media(min-width:600px){.pane{padding:30px 32px}.doc{padding:40px 44px}.cast .r{grid-template-columns:60px 1fr 1fr}.cast .r .ch{grid-column:auto;font-size:16px}}
+@media(min-width:600px){.pane{padding:30px 32px}.doc{padding:40px 44px}.cast .r{grid-template-columns:84px 1fr 1fr}.cast .r .ch{grid-column:auto;font-size:16px}}
 @media(min-width:720px){.f.s{grid-template-columns:90px 130px 1fr auto}.f.c{grid-template-columns:1fr 1fr 130px auto}.f .w{grid-column:auto}}
 .skip *,.skip{transition:none!important;animation:none!important}
 @media(max-width:360px){#nav button{padding:0 11px;font-size:13px}}
@@ -128,7 +128,7 @@ function updateIsland() {
   if (msgOn) return;
   const d = state.day, st = CS.status(d), dt = d.date ? D(d.date).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) : 'Set date';
   $('#isl').classList.toggle('ok', !!(d.date && d.loc && d.call));
-  $('#it').innerHTML = `<span>${dt}</span><u></u><span>Call ${esc(d.call || '--:--')}</span>`;
+  $('#it').innerHTML = `<span>${dt}</span><u></u><span>Call ${d.call ? F(d.call) : '--:--'}</span>`;
   $('#ii').innerHTML = `<div><span>Location</span>${esc(d.loc || 'Not set')}</div><div><span>Status</span>${esc(st ? st.text : 'Set date and call time')}</div><div><span>Scenes</span>${state.scenes.length}</div><div><span>Cast</span>${state.cast.length}</div>`;
 }
 function endMsg() { msgOn = false; $('#isl').classList.remove('msg', 'bad'); $('#iu').hidden = true; updateIsland(); }
@@ -151,11 +151,14 @@ function load() {
   try { state = CS.clean(JSON.parse(localStorage.getItem(KEY))) || empty(); } catch (e) { state = empty(); }
   view = state.scenes.length || state.cast.length ? 'sheet' : 'edit';
 }
+let fmt = '12'; try { fmt = localStorage.getItem('callsheet.fmt') || '12'; } catch (e) {}
+const F = t => { if (!t || fmt === '24') return t || ''; const [h, m] = t.split(':').map(Number); return (h % 12 || 12) + ':' + String(m).padStart(2, '0') + ' ' + (h < 12 ? 'AM' : 'PM'); };
+const FH = t => fmt === '24' ? t : F(t).replace(/ (AM|PM)$/, '<span class="ap"> $1</span>');
 const D = s => { const [y, m, n] = s.split('-').map(Number); return new Date(y, m - 1, n); };
 const byTime = L => [...L].sort((a, b) => CS.toMin(a.time) - CS.toMin(b.time) || (a.num || a.name).localeCompare(b.num || b.name, undefined, { numeric: true }));
 
 const row = (t, x) => { const sc = t === 'scene', lab = esc(sc ? 'scene ' + x.num : x.name);
-  return `<li class="er"><b>${x.time}</b><div>${sc ? 'Scene ' + esc(x.num) : esc(x.name)}<span class="sub">${esc(sc ? x.desc : x.role)}</span></div><span class="ac"><button class="tx" data-a="edit" data-t="${t}" data-id="${x.id}" aria-label="Edit ${lab}">Edit</button><button class="tx del" data-a="del" data-t="${t}" data-id="${x.id}" aria-label="Delete ${lab}">Delete</button></span></li>`; };
+  return `<li class="er"><b>${F(x.time)}</b><div>${sc ? 'Scene ' + esc(x.num) : esc(x.name)}<span class="sub">${esc(sc ? x.desc : x.role)}</span></div><span class="ac"><button class="tx" data-a="edit" data-t="${t}" data-id="${x.id}" aria-label="Edit ${lab}">Edit</button><button class="tx del" data-a="del" data-t="${t}" data-id="${x.id}" aria-label="Delete ${lab}">Delete</button></span></li>`; };
 
 function block(t) {
   const sc = t === 'scene', L = sc ? state.scenes : state.cast, ed = editing && editing.t === t, x = ed ? L.find(y => y.id === editing.id) : null, v = k => (x ? esc(x[k]) : '');
@@ -183,10 +186,10 @@ function sheet() {
   const st = CS.status(d), nx = st && st.days === 0 ? CS.nextIdx(sc) : -1, dt = d.date ? D(d.date) : null;
   return `<article class="doc"><div class="pt">${esc(d.prod || 'Call sheet')}</div><h1 class="dt">${dt ? dt.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) : 'Date not set'}</h1>
 <div class="loc">${esc(d.loc || 'Location not set')}</div>
-<div class="meta"><div class="gc"><span class="k">General call</span><b>${esc(d.call || '--:--')}</b></div><div><span class="k">Scenes</span><b>${sc.length}</b></div><div><span class="k">Cast</span><b>${ca.length}</b></div></div>
-<section><div class="sh"><h2>Schedule</h2></div>${sc.length ? sc.map((x, i) => `<div class="r${i === nx ? ' next' : ''}"><time>${x.time}</time><span class="sn">${esc(x.num)}</span><span>${esc(x.desc)}</span></div>`).join('') : '<p class="empty">No scenes scheduled.</p>'}</section>
-<section class="cast"><div class="sh"><h2>Cast</h2></div>${ca.length ? ca.map(x => `<div class="r"><time>${x.time}</time><span>${esc(x.name)}</span><span class="ch">${esc(x.role)}</span></div>`).join('') : '<p class="empty">No cast added.</p>'}</section></article>
-<div class="act noprint">${shared ? '' : '<button class="btn" data-a="view" data-id="edit">Back to editing</button>'}<button class="btn sec" data-a="print">Print or save as PDF</button></div>`;
+<div class="meta"><div class="gc"><span class="k">General call</span><b>${d.call ? FH(d.call) : '--:--'}</b></div><div><span class="k">Scenes</span><b>${sc.length}</b></div><div><span class="k">Cast</span><b>${ca.length}</b></div></div>
+<section><div class="sh"><h2>Schedule</h2></div>${sc.length ? sc.map((x, i) => `<div class="r${i === nx ? ' next' : ''}"><time>${F(x.time)}</time><span class="sn">${esc(x.num)}</span><span>${esc(x.desc)}</span></div>`).join('') : '<p class="empty">No scenes scheduled.</p>'}</section>
+<section class="cast"><div class="sh"><h2>Cast</h2></div>${ca.length ? ca.map(x => `<div class="r"><time>${F(x.time)}</time><span>${esc(x.name)}</span><span class="ch">${esc(x.role)}</span></div>`).join('') : '<p class="empty">No cast added.</p>'}</section></article>
+<div class="act noprint">${shared ? '' : '<button class="btn" data-a="view" data-id="edit">Back to editing</button>'}<button class="btn sec" data-a="print">Print or save as PDF</button><button class="btn sec" data-a="fmt">${fmt === '12' ? 'Show 24-hour' : 'Show AM/PM'}</button></div>`;
 }
 function render() {
   document.body.dataset.v = view;
@@ -231,9 +234,10 @@ document.addEventListener('click', e => {
   if (!e.target.closest('#isl')) $('#isl').classList.remove('open');
   const b = e.target.closest('[data-a]'); if (!b) return;
   const a = b.dataset.a, t = b.dataset.t, id = b.dataset.id;
-  if (shared && !['print', 'mine', 'unlock'].includes(a)) return;
+  if (shared && !['print', 'mine', 'unlock', 'fmt'].includes(a)) return;
   if (a === 'view') { view = id; editing = null; render(); scrollTo(0, 0); }
   else if (a === 'home') { $('#isl').classList.remove('open'); document.body.classList.remove('in'); try { sessionStorage.removeItem('cs.in'); } catch (e) {} scrollTo(0, 0); }
+  else if (a === 'fmt') { fmt = fmt === '12' ? '24' : '12'; try { localStorage.setItem('callsheet.fmt', fmt); } catch (e) {} render(); }
   else if (a === 'enter') { view = 'edit'; render(); enter(); }
   else if (a === 'demo') { if (!state.scenes.length && !state.cast.length && !state.day.loc) { state = CS.clean(sample()); save(); } view = 'sheet'; render(); enter(); }
   else if (a === 'share') share();
